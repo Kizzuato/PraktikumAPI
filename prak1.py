@@ -6,7 +6,7 @@ import requests
 # print(data["login"])
 
 def ambil_user():
-    url = "https://api.github.com/users/Kkkkkkkkkkkkkkkkkkkk"
+    url = "https://api.github.com/users/Kizzuato"
     respons = requests.get(url, timeout=10)
     if respons.status_code == 200:
         return respons.json()
